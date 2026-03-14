@@ -1,7 +1,8 @@
 {
   "name": "cmsc207_webprofile",
   "version": "1.0.0",
-  "description": "",
+  "description": "Mini-project assignment in CMSC 207",
+  "author": "Ed Realuyo",
   "main": "index.js",
   "scripts": {
     "serve": "npx serve .",
